@@ -3,7 +3,7 @@ import { Platform } from "react-native";
 import Constants from "expo-constants";
 
 // Active Local Wi-Fi IPv4 fallback for local physical device testing
-const DEFAULT_LAN_IP = "10.150.41.72";
+const DEFAULT_LAN_IP = "192.168.8.195";
 
 // Production Vercel backend fallback
 // Must be the final domain: a redirect would drop the sign-in token from requests

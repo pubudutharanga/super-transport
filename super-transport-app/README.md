@@ -59,7 +59,9 @@ React Native mobile application for **Super Transport** admins and drivers, conn
 ```
 super-transport-app/
 ├── assets/
-│   ├── icon.png                 # App Icon (Super Transport logo)
+│   ├── app-icon.png             # Launcher app icon (Super Transport logo)
+│   ├── android-icon-foreground.png # Android adaptive icon foreground
+│   ├── icon.png                 # Super Transport logo (in-app)
 │   ├── logo.png                 # Super Transport logo
 │   └── splash-icon.png          # Startup splash screen graphic
 ├── src/
